@@ -1,5 +1,5 @@
 # Nuvexic
-Nuvexic news
+Nuvexic news nuvexic.com
 
 # Nuvexic News Hub: Categories and Latest Updates
 
